@@ -10,7 +10,7 @@ unless node.platform_family == 'rhel' && node.platform_version.to_i >= 8
   raise 'This recipe supports only RHEL family with version >= 8.'
 end
 
-ENV['CHROME_VERSION'] = ENV['CHROME_VERSION'].to_s.empty? ? '158.0.8127.88' : ENV['CHROME_VERSION']
+ENV['CHROME_VERSION'] = ENV['CHROME_VERSION'].to_s.empty? ? '159.0.8154.112' : ENV['CHROME_VERSION']
 
 execute "dnf install -y https://dl.google.com/linux/chrome/rpm/stable/x86_64/google-chrome-stable-#{ENV['CHROME_VERSION']}-1.x86_64.rpm" do
   user 'root'

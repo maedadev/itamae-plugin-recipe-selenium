@@ -2,7 +2,7 @@ module Itamae
   module Plugin
     module Recipe
       module Selenium
-        VERSION = '0.5.12'
+        VERSION = '0.5.13'
       end
     end
   end
